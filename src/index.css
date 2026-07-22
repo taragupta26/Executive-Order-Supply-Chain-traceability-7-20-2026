@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Clash Display", "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-paper: oklch(0.992 0.002 240);
+  --color-ink: oklch(0.22 0.025 250);
+  --color-ink-soft: oklch(0.3 0.035 245);
+  --color-ink-muted: oklch(0.48 0.02 250);
+  --color-line: oklch(0.22 0.025 250 / 0.1);
+  --color-accent: oklch(0.78 0.055 225);
+  --color-accent-strong: oklch(0.55 0.08 235);
+
+  --color-status-cleared: oklch(0.62 0.11 155);
+  --color-status-risk: oklch(0.72 0.14 75);
+  --color-status-blocked: oklch(0.55 0.16 25);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+}
