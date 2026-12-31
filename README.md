@@ -34,3 +34,7 @@ See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rule
 ## Covered materials map
 
 `public/map/` holds a 3D map of the mines and plants behind the materials covered by 10 U.S.C. 4872 and Executive Order 14415. It is plain HTML and JavaScript with no build step of its own. The site serves it at `/map/index.html`. It is about 250 MB, nearly all of it satellite images and terrain heights. Sources and image licenses are listed at the bottom of the map page.
+
+## License
+
+The code is under the [MIT License](LICENSE). The map's images, terrain heights and borders are not: see [their sources and terms](public/map/DATA-LICENSES.md).
